@@ -20,7 +20,7 @@ export const typescriptRules: DummyRuleMap = {
   'typescript/no-implied-eval': 'error',
   'typescript/no-import-type-side-effects': 'error',
   'typescript/no-invalid-void-type': 'error',
-  'typescript/no-meaningless-void-operator': 'error',
+  'typescript/no-meaningless-void-operator': 'off',
   'typescript/no-misused-new': 'error',
   'typescript/no-misused-promises': 'error',
   'typescript/no-misused-spread': 'error',
